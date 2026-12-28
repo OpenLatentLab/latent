@@ -4,6 +4,10 @@
 
 ## December 28, 2026
 
+### Season 00
+
+- Open [OpenLatentLab on GitHub](https://github.com/OpenLatentLab) in a new tab from the GitHub icon beside the motion control on [Season 00](https://openlatent.net/season-00), [Challenges](https://openlatent.net/challenges) and the [Leaderboard](https://openlatent.net/leaderboard).
+
 ### Install LATΞNT on Mac and Windows
 
 - Open [Downloads](https://openlatent.net/app/#downloads) from the arrow above the colored ring after **Token**, or choose **Menu → Workspace → Desktop app**.
