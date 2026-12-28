@@ -4,6 +4,14 @@
 
 ## December 28, 2026
 
+### Chat history and the image chooser
+
+- [Chat history](https://openlatent.net/app/#chat) saves conversations in this browser. Search by title, archive or restore a chat, or delete its saved copy. Reopen a chat with the current model and Stack.
+- Choose **Branch from here** under a reply to explore another direction. Each branch has its own history.
+- The ghost beside New chat skips past messages and keeps the exchange out of saved history, branches and automatic drafts.
+- Choose **Images** in the chat model picker to open Z-Image Turbo or SoLordZ v2. Your conversation and draft stay in place.
+- The mobile homepage follows the visible screen as browser controls move. The Memory orb has more room to shine.
+
 ### Image models and phones
 
 - [Images](https://openlatent.net/app/#models) now uses the same layout as Text models. Compare samples, check space for the remaining files and save a finished picture from the results view.
