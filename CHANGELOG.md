@@ -4,6 +4,24 @@
 
 ## December 28, 2026
 
+### Your Dashboard
+
+- [Open LATΞNT](https://openlatent.net/app/) to start a prompt, flip through your Stacks or pick up a recent conversation. A direct link still opens the page you chose.
+- Choose **Customize** or tap the sliders on a phone. Pick a theme orb, arrange your widgets and choose up to five shortcuts. Drag the handles or tap a widget to move or resize it. **Preview** your changes, then **Save**.
+- Your layout and shortcuts follow your signed-in account. A nickname you enter for the greeting stays in this browser. If you change the layout during Blackout, save it again after reconnecting to sync it.
+- Turn on **Hide details on arrival** to keep your name, chat titles, saved Stacks and local counts off the Dashboard. Your current draft stays visible.
+
+### Afterglow dictation
+
+- Tap the microphone in the Dashboard or Chat prompt. The wave responds to your voice right where you type. Speak for up to 30 seconds and tap the square. Edit the words before sending, or choose **Undo dictation** to return to your previous draft.
+- The first use downloads 37 MB of English speech files. Transcription runs on your device and works during Blackout after setup.
+
+### Chat history
+
+- Choose **History** beside Chat in the sidebar or at the top of [Chat](https://openlatent.net/app/#chat) on a phone. You can also search from the Dashboard.
+- Browse by day or search by title. Open the options beside a conversation to archive, restore or delete it. Choose **Branch from here** under a saved reply to take a different direction and keep the original.
+- Saved conversations stay in this browser. Ghost Mode keeps new messages out of history.
+
 ### LATΞNT Link
 
 - Keep a large model on your Mac or Windows PC and use it from your phone. Open [Link](https://openlatent.net/app/#link) on the computer, choose the models to share and press **Start Link**. Sign in to the same account on the phone and confirm the matching six digits on both devices.

@@ -16,6 +16,8 @@
 
 ## Start here
 
+- [Customize your Dashboard](https://openlatent.net/app/). Pick a theme orb, arrange widgets and choose shortcuts. On a phone, tap the sliders at the top.
+- [Open Chat](https://openlatent.net/app/#chat). Tap the microphone to dictate, or choose **History** to find a saved conversation on this device.
 - [Pick a model](https://openlatent.net/app/#models). Compare memory and storage, then try a local speed test.
 - [Pair your phone with your computer](LINK.md). Send a message or draw a picture using a model saved on your Mac or Windows PC.
 - [Open Privacy](https://openlatent.net/app/#privacy). Review a web request before sending it, or switch on Blackout Mode to pause network access for LATΞNT tabs in this browser.
