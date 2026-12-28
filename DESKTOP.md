@@ -20,6 +20,10 @@ Open LATΞNT in its own window from the Dock or Start menu. These steps install 
 
 [Microsoft’s guide to Edge apps](https://support.microsoft.com/en-us/edge/install-manage-or-uninstall-apps-in-microsoft-edge)
 
+## Use a model from your phone
+
+Save the model in the desktop window first. [Follow the Link walkthrough](LINK.md) to pair your phone, choose a model and save a picture.
+
 ## First conversation
 
 Open **Models** in the window you plan to use. Start with Pocket or check the memory and storage estimates for another model. The browser and installed app may keep separate copies of files. If you've already saved a model, check for an import option before downloading it again.

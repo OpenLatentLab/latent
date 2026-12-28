@@ -11,7 +11,7 @@
 - Keep the computer awake and its window open. Link needs a direct connection. If your network blocks it, try both devices on the same Wi-Fi. Disconnect or turn on Blackout to end the session. Save any results you want to keep before closing Link.
 - A dropped account read during an update now gets one more attempt. Saving changes still requires a successful response.
 
-[See the device tests](DEVICES.md#link-from-a-smaller-screen)
+[Pair your devices](LINK.md) · [See the device tests](DEVICES.md#link-from-a-smaller-screen)
 
 ### Chat history and the image chooser
 

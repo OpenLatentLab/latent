@@ -17,6 +17,7 @@
 ## Start here
 
 - [Pick a model](https://openlatent.net/app/#models). Compare memory and storage, then try a local speed test.
+- [Pair your phone with your computer](LINK.md). Send a message or draw a picture using a model saved on your Mac or Windows PC.
 - [Open Privacy](https://openlatent.net/app/#privacy). Review a web request before sending it, or switch on Blackout Mode to pause network access for LATΞNT tabs in this browser.
 - [Try an example Stack](https://github.com/OpenLatentLab/stacks#try-it-in-a-minute). Inspect its settings offline with Lens.
 
