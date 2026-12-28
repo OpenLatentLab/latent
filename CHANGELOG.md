@@ -4,6 +4,18 @@
 
 ## December 28, 2026
 
+### Local images
+
+Choose [Models](https://openlatent.net/app/#models) → **Images**. Pick Z-Image Turbo or SoLordZ v2, download the files once, then try a sample or write your own prompt. Drawing runs on the device. Phones can open the same tool. The available graphics memory and browser determine whether a model will run.
+
+- Pause and resume a download, verify files on the device, and remove a model without removing files another model still needs.
+- After setup, use Blackout Mode to try drawing without network access. A new download needs a connection.
+
+### In the workspace
+
+- **Gravity** carries the glass selection and its little jump through the in-app menu bars and mobile dock. The sidebar keeps its own design.
+- **Chat** brings the chrome head, visor and crown into one gentle rise and settle. Reduce Motion keeps the sculpture still.
+
 ### Opening LATΞNT
 
 - **Frequency** brings a wide LATΞNT wordmark and a slow wave of light to the loading screen on computers and phones. The workspace opens as soon as it is ready.
@@ -21,4 +33,5 @@
 
 - **Blackout Mode** pairs its network switch with a rotating globe. The pulse shows the change in connection state across LATΞNT tabs in the same browser. Other apps keep their network access.
 - **[Stacks and Lens](https://github.com/OpenLatentLab/stacks)** include three example setups, an offline viewer, a file format guide and a validator. Compare two setups before importing one.
+
 
