@@ -4,6 +4,12 @@
 
 ## December 28, 2026
 
+### Desktop windows
+
+- The Mac client can now show the desktop through the Horizon sidebar. The reading area stays solid. Collapse the sidebar to leave a narrow strip of app icons, or press ⌘9 to open Privacy.
+- The Mac and Windows clients share the Frequency animation while the workspace opens. It ends when the workspace is ready and respects Reduce Motion.
+- [Report a security issue in private](SECURITY.md).
+
 ### Local images
 
 Choose [Models](https://openlatent.net/app/#models) → **Images**. Pick Z-Image Turbo or SoLordZ v2, download the files once, then try a sample or write your own prompt. Drawing runs on the device. Phones can open the same tool. The available graphics memory and browser determine whether a model will run.
@@ -33,5 +39,6 @@ Choose [Models](https://openlatent.net/app/#models) → **Images**. Pick Z-Image
 
 - **Blackout Mode** pairs its network switch with a rotating globe. The pulse shows the change in connection state across LATΞNT tabs in the same browser. Other apps keep their network access.
 - **[Stacks and Lens](https://github.com/OpenLatentLab/stacks)** include three example setups, an offline viewer, a file format guide and a validator. Compare two setups before importing one.
+
 
 
