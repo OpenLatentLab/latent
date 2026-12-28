@@ -4,6 +4,13 @@
 
 ## December 28, 2026
 
+### Image models and phones
+
+- [Images](https://openlatent.net/app/#models) now uses the same layout as Text models. Compare samples, check space for the remaining files and save a finished picture from the results view.
+- Think stays off on iPhone. On Android phones, check memory, processor and available storage before downloading. Pocket remains the first choice for phones. Existing model files stay on the device.
+- The send button brings the particle animation to phones. The network switch pulses when you change it and respects reduced motion.
+- The [Season leaderboard](https://openlatent.net/leaderboard) centers each tab and its empty state on small screens. The theme controls leave more room for footer links.
+
 ### On GitHub
 
 - [Open three example Stacks](https://github.com/OpenLatentLab/stacks#explore-three-setups), compare their settings in Lens and [report security issues privately](SECURITY.md).
