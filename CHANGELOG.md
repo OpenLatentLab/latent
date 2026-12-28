@@ -4,6 +4,12 @@
 
 ## December 28, 2026
 
+### Install LATΞNT on Mac and Windows
+
+- Open [Downloads](https://openlatent.net/app/#downloads) from the arrow above the colored ring after **Token**, or choose **Menu → Workspace → Desktop app**.
+- Choose **Install on Mac**, **Install on Windows** or **Windows on ARM**. The [installation guide](https://openlatent.net/docs#install/mac-and-windows) walks you through setup in your browser.
+- Use the sun and moon to preview the Dashboard in Mercury and Obsidian. Once you open LATΞNT in its own app window, the download shortcut stays out of the menus.
+
 ### Dashboard navigation and motion
 
 - Choose **Studio** on the website to open your [Dashboard](https://openlatent.net/app/#dashboard). It shares the workspace sidebar on desktop and the bottom bar on phones. The footer keeps the legal links, X and GitHub together.
