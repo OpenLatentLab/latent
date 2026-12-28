@@ -1,8 +1,14 @@
+[![LATΞNT](assets/frequency.svg)](https://openlatent.net/)
+
 # LATΞNT
 
 **Private AI that runs on your device.** Choose a model, build an agent and keep the conversation going offline.
 
 [Open LATΞNT](https://openlatent.net/app/) · [Read the guides](https://openlatent.net/app/#docs) · [What's new](CHANGELOG.md) · [Stacks and Lens](https://github.com/OpenLatentLab/stacks)
+
+## On your device
+
+[**Install on Mac**](DESKTOP.md#mac)　·　[**Install on Windows**](DESKTOP.md#windows)　·　[Desktop releases](https://github.com/OpenLatentLab/latent/releases)　·　[Device tests](DEVICES.md)
 
 ## Start here
 
@@ -10,7 +16,18 @@
 - [Open Privacy](https://openlatent.net/app/#privacy). Review a web request before sending it, or switch on Blackout Mode to pause network access for LATΞNT tabs in this browser.
 - [Try an example Stack](https://github.com/OpenLatentLab/stacks#try-it-in-a-minute). Inspect its settings offline with Lens.
 
+## Two images, made on one Mac
+
+| [Z-Image Turbo](DEVICES.md) | [SoLordZ v2](DEVICES.md) |
+| :---: | :---: |
+| [![Blue glass bird](assets/glass-bird.png)](DEVICES.md) | [![A paper crane at sunset](assets/origami-crane.png)](DEVICES.md) |
+| 512 × 512 · Seed 7 | 384 × 384 · Seed 13 |
+
+[Repeat the tests](DEVICES.md#repeat-the-sample) with the examples in **Models → Images**.
+
 ## Project updates
 
 Read the [release notes](CHANGELOG.md) for changes to chat, images and the desktop experience. The [Stacks repository](https://github.com/OpenLatentLab/stacks) contains the file format, developer tools and working examples.
+
+[Report a security issue in private](SECURITY.md) · [OpenLatentLab](https://github.com/OpenLatentLab) · [Follow @openlatent](https://x.com/openlatent)
 

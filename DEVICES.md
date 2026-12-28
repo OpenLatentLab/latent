@@ -1,0 +1,35 @@
+# Device tests
+
+These tests used the LATΞNT workspace on an Apple M4 Max with 48 GB of unified memory, macOS 27.2 and Chromium 156. The timers below cover one generation per row, with the files already saved. A smaller window still uses the Mac’s hardware.
+
+| Model | Test | Size | Seed | Result |
+| --- | --- | --- | --- | --- |
+| Z-Image Turbo | Glass bird in the desktop layout | 512 × 512 | 7 | 24.5 s |
+| SoLordZ v2 | Origami crane in the 393 × 852 layout | 384 × 384 | 13 | 16.8 s |
+| Z-Image Turbo | Blackout Mode on | 256 × 256 | 1397597312 | 11.8 s |
+
+| [Glass bird](assets/glass-bird.png) | [Origami crane](assets/origami-crane.png) |
+| :---: | :---: |
+| ![Cobalt glass bird on a black stand](assets/glass-bird.png) | ![Origami crane with translucent wings at sunset](assets/origami-crane.png) |
+
+These runs used different sizes. Use the same model, size, sample and device settings for a speed comparison. A phone has its own memory limits. A narrow desktop window checks the layout only.
+
+## Repeat the sample
+
+1. In [Models](https://openlatent.net/app/#models), select **Images**. Choose **Z-Image Turbo** for the bird or **SoLordZ v2** for the crane.
+2. Check the browser’s graphics support and storage estimate. Download the files once and let the app verify them.
+3. Choose **Try sample**. Leave the prompt and size as supplied to reuse the sample seed, the number that controls the starting noise.
+4. Select **Generate on device**. Record the time beside the finished image. For a more representative result, run it three times and use the middle value. Hardware and browser differences can change the pixels and the time.
+5. To test a local run, turn off network access in [Blackout Mode](https://openlatent.net/app/#privacy). Return to Images and generate again. A change of size or prompt gives you a new seed.
+
+## Check a chat model
+
+1. In **Models → Text models**, open **Best for this device** and select the badge next to a model, such as **Check specs**.
+2. Compare the space needed on disk with the memory the model may use while answering. The browser may leave some values unknown.
+3. After the model is on your device, run **Test speed**. Keep the model, operating system, browser version and device alongside the measured tokens per second.
+
+## Sharing results
+
+[Suggest a result](https://github.com/OpenLatentLab/latent/pulls) by proposing a change to this file with the hardware, memory, browser, model, size and timing. Use a built-in example. Leave out account details, real prompts, screenshots of private work and device serial numbers.
+
+[Installation](DESKTOP.md) · [Release notes](CHANGELOG.md) · [Private security reports](SECURITY.md)
