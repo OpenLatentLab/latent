@@ -2,7 +2,11 @@
 
 # LATΞNT
 
-**Private AI that runs on your device.** Choose a model, build an agent and keep the conversation going offline.
+**⊹ Private, uncensored intelligence that runs on your device.**
+
+⊹ Designed for quantum resistance.
+
+⊹ Your intelligence. Your rules.
 
 [Open LATΞNT](https://openlatent.net/app/) · [Read the guides](https://openlatent.net/app/#docs) · [What's new](CHANGELOG.md) · [Stacks and Lens](https://github.com/OpenLatentLab/stacks)
 
@@ -30,4 +34,3 @@
 Read the [release notes](CHANGELOG.md) for changes to chat, images and the desktop experience. The [Stacks repository](https://github.com/OpenLatentLab/stacks) contains the file format, developer tools and working examples.
 
 [Report a security issue in private](SECURITY.md) · [OpenLatentLab](https://github.com/OpenLatentLab) · [Follow @openlatent](https://x.com/openlatent)
-
