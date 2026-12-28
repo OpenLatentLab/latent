@@ -22,6 +22,20 @@ These runs used different sizes. Use the same model, size, sample and device set
 4. Select **Generate on device**. Record the time beside the finished image. For a more representative result, run it three times and use the middle value. Hardware and browser differences can change the pixels and the time.
 5. To test a local run, turn off network access in [Blackout Mode](https://openlatent.net/app/#privacy). Return to Images and generate again. A change of size or prompt gives you a new seed.
 
+## Link from a smaller screen
+
+We paired two separate browser sessions on the same M4 Max using a test account. The receiving window had a 402 × 822 viewport and no model files. This checks the transfer and mobile layout. The Mac ran all three models.
+
+| Shared on the Mac | Checked on the receiving side |
+| --- | --- |
+| Think | A text reply and a follow-up that remembered a name |
+| Z-Image Turbo | Saved 384 × 384 and 512 × 512 PNG files |
+| SoLordZ v2 | Saved a 384 × 384 PNG file |
+
+To repeat this on your devices, open [Link](https://openlatent.net/app/#link) in the same account on both. Share a saved model from your computer, choose the computer on your phone and compare the six digits before accepting on each screen. Try a question or a picture. Check the model name, save the result, then disconnect on one device and check that the session ends on both.
+
+In separate runs, another account couldn’t see the computer, and turning on Blackout in a third tab ended the connection.
+
 ## Check a chat model
 
 1. In **Models → Text models**, open **Best for this device** and select the badge next to a model, such as **Check specs**.

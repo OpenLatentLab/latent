@@ -4,6 +4,15 @@
 
 ## December 28, 2026
 
+### LATΞNT Link
+
+- Keep a large model on your Mac or Windows PC and use it from your phone. Open [Link](https://openlatent.net/app/#link) on the computer, choose the models to share and press **Start Link**. Sign in to the same account on the phone and confirm the matching six digits on both devices.
+- Ask a follow-up question, switch to an image model, or save a full-size PNG. The computer runs the model. You can see its name, watch progress and stop a request from the phone.
+- Keep the computer awake and its window open. Link needs a direct connection. If your network blocks it, try both devices on the same Wi-Fi. Disconnect or turn on Blackout to end the session. Save any results you want to keep before closing Link.
+- A dropped account read during an update now gets one more attempt. Saving changes still requires a successful response.
+
+[See the device tests](DEVICES.md#link-from-a-smaller-screen)
+
 ### Chat history and the image chooser
 
 - [Chat history](https://openlatent.net/app/#chat) saves conversations in this browser. Search by title, archive or restore a chat, or delete its saved copy. Reopen a chat with the current model and Stack.
