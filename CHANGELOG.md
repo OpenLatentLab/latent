@@ -4,6 +4,12 @@
 
 ## December 28, 2026
 
+### Dashboard navigation and motion
+
+- Choose **Studio** on the website to open your [Dashboard](https://openlatent.net/app/#dashboard). It shares the workspace sidebar on desktop and the bottom bar on phones. The footer keeps the legal links, X and GitHub together.
+- The portrait blends into each theme, and the sculpture in **My models** stays inside its frame as it turns.
+- Cards lift as you hover and sway when you scroll or tap. A blue pulse marks the start of **Blackout Mode** and an amber pulse marks the return of network access. **Reduce motion** keeps the controls still.
+
 ### Your Dashboard
 
 - [Open LATΞNT](https://openlatent.net/app/) to start a prompt, flip through your Stacks or pick up a recent conversation. A direct link still opens the page you chose.
