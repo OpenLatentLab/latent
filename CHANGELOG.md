@@ -4,6 +4,16 @@
 
 ## December 28, 2026
 
+### iPhone Duo and Chat
+
+- The Dashboard keeps the message box clear of the menu in landscape and makes room for longer drafts in split view. Peptide Research now shows all five tools on small screens.
+- Chat uses less working memory on iPhone while keeping the same reply limits. Open LATΞNT from the Home Screen, then choose **Models → Chat** to get started.
+
+### Ripple and the prism announcement
+
+- Tap the three bars in **Token** to send a ripple across the water. The card follows your finish and shows a still version with reduced motion.
+- The homepage and [Season 00](https://openlatent.net/season-00) now read “The next chapter starts on the blockchain.” The words **blockchain** and **Inscribing** share a prism effect that follows your motion settings.
+
 ### Season 00
 
 - Open [OpenLatentLab on GitHub](https://github.com/OpenLatentLab) in a new tab from the GitHub icon beside the motion control on [Season 00](https://openlatent.net/season-00), [Challenges](https://openlatent.net/challenges) and the [Leaderboard](https://openlatent.net/leaderboard).
