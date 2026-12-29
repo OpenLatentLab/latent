@@ -4,6 +4,11 @@
 
 ## December 29, 2026
 
+### Smoother entry
+
+- The opening film now prepares the public page artwork that fits your screen while it plays. Skip and reduced motion still take you straight to the page.
+- Season 00 and the app sign-in screen now recognize signed-out visitors without reporting a failed sign-in.
+
 ### Season 00 · Proof of Local
 
 - [Seven new challenges](https://openlatent.net/challenges) are worth up to **1,700 LP** per pass. Open the installed app, get a local reply, try Blackout Mode, time the blue glass bird, make a setup card, pair two screens and remix a Stack.
