@@ -4,6 +4,10 @@
 
 ## December 29, 2026
 
+### GitHub beside X
+
+- The new silver GitHub button opens [OpenLatentLab](https://github.com/OpenLatentLab) in a new tab from [Home](https://openlatent.net/) and [Downloads](https://openlatent.net/app/#downloads). The mobile navigation bar uses **App ↗** to give both links more space. The menu stays the same.
+
 ### Smoother entry
 
 - The opening film now prepares the public page artwork that fits your screen while it plays. Skip and reduced motion still take you straight to the page.
