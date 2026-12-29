@@ -4,6 +4,14 @@
 
 ## December 29, 2026
 
+### Season 00 · Proof of Local
+
+- [Seven new challenges](https://openlatent.net/challenges) are worth up to **1,700 LP** per pass. Open the installed app, get a local reply, try Blackout Mode, time the blue glass bird, make a setup card, pair two screens and remix a Stack.
+- [Start Proof of Local](https://openlatent.net/app/#proof) on each device you use. Eligible online runs credit your pass automatically. For offline runs, reconnect and tap **Collect**. Each challenge pays once. Making a setup card earns the same LP whether you keep it private or share it on X.
+- [The guide](https://openlatent.net/docs#pass/proof-of-local) explains each task and what the app sends when you collect. Your prompts, replies and pictures stay out of the points system.
+- The public homepage, Docs, Season 00 and Challenges have separate search descriptions. Pass details, invitations and the private workspace stay out of the sitemap.
+- Reduced motion loads a lighter homepage. The message box and chapter links are easier to tap on phones. Season 00 reserves space for your score and the Mods grid keeps visible cards steady as it loads.
+
 ### Page titles and menu transitions
 
 - The [homepage](https://openlatent.net/) and its link preview now read **L A T Ξ N T · Uncensored Intelligence**. The three-bar name also appears in tabs, share cards and the Home Screen install label.
