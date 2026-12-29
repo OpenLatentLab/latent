@@ -4,6 +4,10 @@
 
 ## December 29, 2026
 
+### One header for Home and Downloads
+
+- The LATΞNT wordmark, navigation and menu on [Downloads](https://openlatent.net/app/#downloads) now use the same layout as Home. They resize together when you turn a phone sideways or move between screens.
+
 ### Downloads transition
 
 - [Downloads](https://openlatent.net/app/#downloads) now opens with the same liquid metal sweep as the other pages. Going straight to the link or using reduced motion skips the sweep.
