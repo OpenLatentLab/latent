@@ -6,6 +6,7 @@
 
 ### iPhone Duo and Chat
 
+- Chat now rewraps long drafts as you fold, unfold or switch to split view on iPhone Duo. Your selection stays in place, and replies can keep streaming as the window changes size.
 - The Dashboard keeps the message box clear of the menu in landscape and makes room for longer drafts in split view. Peptide Research now shows all five tools on small screens.
 - Chat uses less working memory on iPhone while keeping the same reply limits. Open LATΞNT from the Home Screen, then choose **Models → Chat** to get started.
 
