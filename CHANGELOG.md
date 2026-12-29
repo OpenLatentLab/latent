@@ -4,6 +4,11 @@
 
 ## December 28, 2026
 
+### Token launch status
+
+- The LATΞNT token has not launched. The contract bar on [openlatent.net](https://openlatent.net/) now reads **CA: AWAITING OFFICIAL LAUNCH**. There is no official contract address to copy.
+- The prism effect follows all three words. The notice stays readable with larger text or reduced motion.
+
 ### iPhone Duo and Chat
 
 - Chat now rewraps long drafts as you fold, unfold or switch to split view on iPhone Duo. Your selection stays in place, and replies can keep streaming as the window changes size.
