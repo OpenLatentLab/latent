@@ -4,6 +4,8 @@
 
 Open LATΞNT in its own window from the Dock or Start menu. These steps install the web app and use your usual beta access. For standalone desktop builds, use the [official release channel](https://github.com/OpenLatentLab/latent/releases).
 
+[Open Downloads](https://openlatent.net/app/#downloads) to choose a platform or check system requirements. The page picks up your workspace colors. The sun and moon under the laptop let you compare previews without changing your saved settings.
+
 ## Mac
 
 1. In Safari on macOS Sonoma 14 or later, [open LATΞNT](https://openlatent.net/app/), sign in and enter the workspace.

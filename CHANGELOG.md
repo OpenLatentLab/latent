@@ -2,6 +2,14 @@
 
 [Open the workspace](https://openlatent.net/app/) · [Read the guides](https://openlatent.net/app/#docs) · [Explore Stacks](https://github.com/OpenLatentLab/stacks)
 
+## December 29, 2026
+
+### Eclipse Downloads
+
+- The navigation on [Downloads](https://openlatent.net/app/#downloads) stays readable on a dark background. On smaller screens, open the two-line menu to reach the same pages.
+- The eclipse and install buttons use your workspace colors. The laptop shows the selected finish or the light or dark preview for a shuffled palette. Try the sun and moon without changing your saved appearance.
+- Find Mac, Windows and Windows on ARM instructions in the [installation guide](https://openlatent.net/docs#install/mac-and-windows).
+
 ## December 28, 2026
 
 ### Contact and credits
