@@ -4,9 +4,14 @@
 
 ## December 29, 2026
 
+### Shared navigation on Downloads
+
+- [Downloads](https://openlatent.net/app/#downloads) now uses the same announcement bar, navigation and full menu as [Home](https://openlatent.net/). The chapter links take you straight to the right section on Home.
+- On mobile, **App ↗** stays in the top bar. Open the menu and the header shows just the LATΞNT logo and the close button.
+
 ### GitHub beside X
 
-- The new silver GitHub button opens [OpenLatentLab](https://github.com/OpenLatentLab) in a new tab from [Home](https://openlatent.net/) and [Downloads](https://openlatent.net/app/#downloads). The mobile navigation bar uses **App ↗** to give both links more space. The menu stays the same.
+- The new silver GitHub button opens [OpenLatentLab](https://github.com/OpenLatentLab) in a new tab from [Home](https://openlatent.net/) and [Downloads](https://openlatent.net/app/#downloads). The mobile navigation bar uses **App ↗** to give both links more space.
 
 ### Smoother entry
 
