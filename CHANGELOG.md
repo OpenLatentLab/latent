@@ -4,6 +4,11 @@
 
 ## December 29, 2026
 
+### Page titles and menu transitions
+
+- The [homepage](https://openlatent.net/) and its link preview now read **L A T Ξ N T · Uncensored Intelligence**. The three-bar name also appears in tabs, share cards and the Home Screen install label.
+- The menu stops drawing its spark trail as you switch pages to prevent a white flash. The liquid metal transition still plays when motion is on.
+
 ### One header for Home and Downloads
 
 - The LATΞNT wordmark, navigation and menu on [Downloads](https://openlatent.net/app/#downloads) now use the same layout as Home. They resize together when you turn a phone sideways or move between screens.
