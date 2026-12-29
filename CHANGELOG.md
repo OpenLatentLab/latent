@@ -4,6 +4,10 @@
 
 ## December 28, 2026
 
+### Fake token warning
+
+- The announcement bar on [openlatent.net](https://openlatent.net/) now reads **No CA Yet ⚠ Beware of Fakes**. LATΞNT has not launched a token or published an official contract address. Any token currently claiming to be LATΞNT is unofficial.
+
 ### Token launch status
 
 - The LATΞNT token has not launched. The contract bar on [openlatent.net](https://openlatent.net/) now reads **CA: AWAITING OFFICIAL LAUNCH**. There is no official contract address to copy.
