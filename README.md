@@ -32,6 +32,10 @@
 
 [Repeat the tests](DEVICES.md#repeat-the-sample) with the examples in **Models → Images**.
 
+## Contact
+
+For help with sign-in, installation or privacy, email [hello@openlatent.net](mailto:hello@openlatent.net). Include your device, browser and the step where you got stuck. Keep sign-in codes, recovery keys and private chats out of email.
+
 ## Project updates
 
 Read the [release notes](CHANGELOG.md) for changes to chat, images and the desktop experience. The [Stacks repository](https://github.com/OpenLatentLab/stacks) contains the file format, developer tools and working examples.

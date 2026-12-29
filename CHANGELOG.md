@@ -4,6 +4,11 @@
 
 ## December 28, 2026
 
+### Contact and credits
+
+- You can now email [hello@openlatent.net](mailto:hello@openlatent.net) from the sign-in screen, Season 00, Downloads, the workspace and our policy notices. The [contact guide](https://openlatent.net/docs#help/contact) is available before sign-in.
+- The website, app and Downloads share the same copyright line, **© OpenLatentLab 2026**.
+
 ### Fake token warning
 
 - The announcement bar on [openlatent.net](https://openlatent.net/) now reads **No CA Yet ⚠ Beware of Fakes**. LATΞNT has not launched a token or published an official contract address. Any token currently claiming to be LATΞNT is unofficial.

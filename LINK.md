@@ -41,3 +41,4 @@ Check the account on both devices. Make sure **Network access** is enabled on ea
 
 Turning on **Blackout** on either side ends Link. When you’re ready to reconnect, turn network access back on and pair again.
 
+Still stuck? Email [hello@openlatent.net](mailto:hello@openlatent.net) with the two device types and the step that failed. Keep pairing codes, private links and conversation text on your devices.

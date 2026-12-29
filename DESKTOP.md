@@ -30,4 +30,6 @@ Open **Models** in the window you plan to use. Start with Pocket or check the me
 
 To prepare for a trip, open **Privacy → Offline Kit** while connected, complete setup and test a reply offline. Keep a separate copy of anything you want to keep before removing the app or clearing its storage.
 
+Need help installing LATΞNT? Email [hello@openlatent.net](mailto:hello@openlatent.net) with your operating system, browser and the last step you reached.
+
 [Open the workspace](https://openlatent.net/app/) · [Read the guides](https://openlatent.net/app/#docs) · [Report a security issue](SECURITY.md)

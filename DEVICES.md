@@ -46,4 +46,6 @@ In separate runs, another account couldn’t see the computer, and turning on Bl
 
 [Suggest a result](https://github.com/OpenLatentLab/latent/pulls) by proposing a change to this file with the hardware, memory, browser, model, size and timing. Use a built-in example. Leave out account details, real prompts, screenshots of private work and device serial numbers.
 
+For device compatibility questions, email [hello@openlatent.net](mailto:hello@openlatent.net) with your device, browser and model name.
+
 [Installation](DESKTOP.md) · [Release notes](CHANGELOG.md) · [Private security reports](SECURITY.md)
