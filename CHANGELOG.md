@@ -4,6 +4,11 @@
 
 ## December 29, 2026
 
+### Downloads transition
+
+- [Downloads](https://openlatent.net/app/#downloads) now opens with the same liquid metal sweep as the other pages. Going straight to the link or using reduced motion skips the sweep.
+- Downloads loads the install page first and leaves the rest of the workspace for when you open it. The laptop preview retries if its image stalls.
+
 ### Eclipse Downloads
 
 - The navigation on [Downloads](https://openlatent.net/app/#downloads) stays readable on a dark background. On smaller screens, open the two-line menu to reach the same pages.
