@@ -4,6 +4,11 @@
 
 ## December 29, 2026
 
+### Early Access footer
+
+- [Early Access](https://openlatent.net/early-access) now shows © OpenLatentLab 2026 with links to [Privacy](https://openlatent.net/early-access?notice=privacy), [Cookies](https://openlatent.net/early-access?notice=cookies), [Terms](https://openlatent.net/early-access?notice=terms) and [hello@openlatent.net](mailto:hello@openlatent.net).
+- You can read a notice and close it without losing your place in Season 00 or clearing the email you entered. On small screens, tap **Email** to get in touch.
+
 ### Shared navigation on Downloads
 
 - [Downloads](https://openlatent.net/app/#downloads) now uses the same announcement bar, navigation and full menu as [Home](https://openlatent.net/). The chapter links take you straight to the right section on Home.
