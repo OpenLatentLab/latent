@@ -4,6 +4,12 @@
 
 ## December 29, 2026
 
+### EVOLVE and DNA are in testing
+
+- [EVOLVE](https://openlatent.net/app/#evolve) and [DNA](https://openlatent.net/app/#dna) now show a preview of what’s coming to Alpha. You can open Chat directly from either preview.
+- Testing access lasts up to 20 minutes. **Lock testing** closes both editors and pauses the active profile in Chat. New Offline Kits leave out the editors.
+- [Launchpad](https://openlatent.net/app/#launch) now describes publishing a trained model with an optional dedicated token.
+
 ### EVOLVE and DNA
 
 - Choose **Teach LATΞNT** under a local Chat reply to save a correction in [EVOLVE](https://openlatent.net/app/#evolve). Compare two fresh replies with the same model, review the result and keep, pause or revise the lesson. History lets you restore an earlier version.
