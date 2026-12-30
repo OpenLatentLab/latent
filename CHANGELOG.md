@@ -4,6 +4,14 @@
 
 ## December 29, 2026
 
+### EVOLVE and DNA
+
+- Choose **Teach LATΞNT** under a local Chat reply to save a correction in [EVOLVE](https://openlatent.net/app/#evolve). Compare two fresh replies with the same model, review the result and keep, pause or revise the lesson. History lets you restore an earlier version.
+- Use [DNA](https://openlatent.net/app/#dna) to keep separate profiles for different projects. Switch local models without rewriting your preferences, or fork a profile to try a different voice.
+- Profiles stay on the device. To take one with you, choose the fields and lessons to include in a password-protected `.dna` file. Review the instructions on import before turning the profile on.
+- Both screens follow your workspace theme. On a phone, open **More** to find them. See [Teach a better reply](https://openlatent.net/docs#start/evolve) and [Use a profile across models](https://openlatent.net/docs#start/dna).
+- The signed-in app now shows the same **No CA ⚠ Beware of Fakes** warning as the homepage.
+
 ### Shorter contract warning
 
 - The [public website](https://openlatent.net/) now reads **No CA ⚠ Beware of Fakes**. The warning keeps the same colors and animation.
