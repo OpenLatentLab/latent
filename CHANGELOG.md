@@ -4,6 +4,10 @@
 
 ## December 29, 2026
 
+### Shorter contract warning
+
+- The [public website](https://openlatent.net/) now reads **No CA ⚠ Beware of Fakes**. The warning keeps the same colors and animation.
+
 ### Early Access footer
 
 - [Early Access](https://openlatent.net/early-access) now shows © OpenLatentLab 2026 with links to [Privacy](https://openlatent.net/early-access?notice=privacy), [Cookies](https://openlatent.net/early-access?notice=cookies), [Terms](https://openlatent.net/early-access?notice=terms) and [hello@openlatent.net](mailto:hello@openlatent.net).
