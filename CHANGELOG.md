@@ -4,6 +4,11 @@
 
 ## December 30, 2026
 
+### Smoother artwork in Models and Agents
+
+- [Models](https://openlatent.net/app/#models) shows smoother planet edges and steadier reflections on thin rings, including the still artwork used with Reduce motion.
+- In [Agents](https://openlatent.net/app/#agents), each sculpture stays visible as its card changes size and resumes from the angle you left it at.
+
 ### A new way to explore your workspace
 
 - In [Models](https://openlatent.net/app/#models), tap a planet or swipe to bring a different model forward. Each text model has its own landscape. Images uses the same controls and lets you open a sample and try its prompt. Link brings the two devices together on the same screen.
