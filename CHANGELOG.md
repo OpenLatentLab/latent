@@ -4,6 +4,11 @@
 
 ## December 30, 2026
 
+### Smoother motion in Stacks and DNA
+
+- In [Stacks](https://openlatent.net/app/#stacks), each sleeve holds its last pose while you browse and resumes when it returns to the front.
+- In [DNA](https://openlatent.net/app/#dna), the tree and helix have smoother curves and steadier highlights. Drag the strand to interrupt a turn. With Reduce motion on, both pages show detailed still artwork.
+
 ### Smoother artwork in Models and Agents
 
 - [Models](https://openlatent.net/app/#models) shows smoother planet edges and steadier reflections on thin rings, including the still artwork used with Reduce motion.
