@@ -4,6 +4,13 @@
 
 ## December 30, 2026
 
+### Compute and the Afterlight sign-in
+
+- Explore [Compute](https://openlatent.net/app/#compute) through Rent, Trade and Supply. Each choice pairs a new landscape with an example of how GPU time works.
+- Inside the password-gated simulation, buy an hour of GPU time, run a model for 15 minutes and list the remaining 45. Set a Stack budget, compare rates, offer capacity or try a futures hedge with sample prices.
+- The [Compute guide](https://openlatent.net/docs#start/compute) walks you through all six sections.
+- On the [sign-in screen](https://openlatent.net/?return=app), sand falls from the three bars of the LATΞNT mark. Pause it at any time or use Reduce Motion for a still scene.
+
 ### Smoother motion in Stacks and DNA
 
 - In [Stacks](https://openlatent.net/app/#stacks), each sleeve holds its last pose while you browse and resumes when it returns to the front.
