@@ -2,6 +2,16 @@
 
 [Open the workspace](https://openlatent.net/app/) · [Read the guides](https://openlatent.net/app/#docs) · [Explore Stacks](https://github.com/OpenLatentLab/stacks)
 
+## December 30, 2026
+
+### A new way to explore your workspace
+
+- In [Models](https://openlatent.net/app/#models), tap a planet or swipe to bring a different model forward. Each text model has its own landscape. Images uses the same controls and lets you open a sample and try its prompt. Link brings the two devices together on the same screen.
+- In [Agents](https://openlatent.net/app/#agents), expand Launch Desk, Research Desk or Second Opinion. Start with your own notes or try the selected agent’s example.
+- Browse the four starter [Stacks](https://openlatent.net/app/#stacks) by cover. Preview the model and Mods, then remix the Stack.
+- The [DNA](https://openlatent.net/app/#dna) editor remains in testing for Alpha. After unlocking it, drag the strand to rotate it, tap to move between fields or pick one of the six labels. Preview a previous generation and restore it as a new copy.
+- With reduced motion enabled, the artwork stays still and the same controls remain available.
+
 ## December 29, 2026
 
 ### DNA in the workspace menu
