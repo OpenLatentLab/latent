@@ -4,6 +4,11 @@
 
 ## December 29, 2026
 
+### DNA in the workspace menu
+
+- [DNA](https://openlatent.net/app/#dna) now sits below Docs at the end of the menu on desktop and mobile. It remains in testing for Alpha.
+- Removed EVOLVE and the Teach action from Chat. Your saved DNA profiles and their history stay on this device. Only your selected profile fields carry over to new replies and exports.
+
 ### EVOLVE and DNA are in testing
 
 - [EVOLVE](https://openlatent.net/app/#evolve) and [DNA](https://openlatent.net/app/#dna) now show a preview of what’s coming to Alpha. You can open Chat directly from either preview.
