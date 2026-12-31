@@ -4,9 +4,9 @@ These tests used the LATΞNT workspace on an Apple M4 Max with 48 GB of unified 
 
 | Model | Test | Size | Seed | Result |
 | --- | --- | --- | --- | --- |
-| Z-Image Turbo | Glass bird in the desktop layout | 512 × 512 | 7 | 24.5 s |
-| SoLordZ v2 | Origami crane in the 393 × 852 layout | 384 × 384 | 13 | 16.8 s |
-| Z-Image Turbo | Blackout Mode on | 256 × 256 | 1397597312 | 11.8 s |
+| Glass · Z-Image Turbo | Glass bird in the desktop layout | 512 × 512 | 7 | 24.5 s |
+| Dusk · SoLordZ v2 | Origami crane in the 393 × 852 layout | 384 × 384 | 13 | 16.8 s |
+| Glass · Z-Image Turbo | Blackout Mode on | 256 × 256 | 1397597312 | 11.8 s |
 
 | [Glass bird](assets/glass-bird.png) | [Origami crane](assets/origami-crane.png) |
 | :---: | :---: |
@@ -14,9 +14,15 @@ These tests used the LATΞNT workspace on an Apple M4 Max with 48 GB of unified 
 
 These runs used different sizes. Use the same model, size, sample and device settings for a speed comparison. A phone has its own memory limits. A narrow desktop window checks the layout only.
 
+## LATΞNT LABS editions
+
+We also imported [Glass](https://huggingface.co/OpenLatentLab/LATENT-Glass) and [Dusk](https://huggingface.co/OpenLatentLab/LATENT-Dusk) from local files on the Mac. Glass generated a 512 × 512 PNG with seed 7 in 34.6 seconds. Dusk reused the same verified 335,304,388-byte decoder and generated a 384 × 384 PNG with seed 13 in 39.1 seconds. We ran each sample once.
+
+We checked the **Verified** shield for all six editions after import. For Roam we used the 7.95 GB version. The shield confirms that the files match their expected checksums.
+
 ## Repeat the sample
 
-1. In [Models](https://openlatent.net/app/#models), select **Images**. Choose **Z-Image Turbo** for the bird or **SoLordZ v2** for the crane.
+1. In [Models](https://openlatent.net/app/#models), select **Images**. Choose **Glass** for the bird or **Dusk** for the crane.
 2. Check the browser’s graphics support and storage estimate. Download the files once and let the app verify them.
 3. Choose **Try sample**. Leave the prompt and size as supplied to reuse the sample seed, the number that controls the starting noise.
 4. Select **Generate on device**. Record the time beside the finished image. For a more representative result, run it three times and use the middle value. Hardware and browser differences can change the pixels and the time.
@@ -29,8 +35,8 @@ We paired two separate browser sessions on the same M4 Max using a test account.
 | Shared on the Mac | Checked on the receiving side |
 | --- | --- |
 | Think | A text reply and a follow-up that remembered a name |
-| Z-Image Turbo | Saved 384 × 384 and 512 × 512 PNG files |
-| SoLordZ v2 | Saved a 384 × 384 PNG file |
+| Glass · Z-Image Turbo | Saved 384 × 384 and 512 × 512 PNG files |
+| Dusk · SoLordZ v2 | Saved a 384 × 384 PNG file |
 
 To repeat this on your devices, open [Link](https://openlatent.net/app/#link) in the same account on both. Share a saved model from your computer, choose the computer on your phone and compare the six digits before accepting on each screen. Try a question or a picture. Check the model name, save the result, then disconnect on one device and check that the session ends on both.
 
