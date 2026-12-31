@@ -19,6 +19,7 @@
 - [Customize your Dashboard](https://openlatent.net/app/). Pick a theme orb, arrange widgets and choose shortcuts. On a phone, tap the sliders at the top.
 - [Open Chat](https://openlatent.net/app/#chat). Tap the microphone to dictate, or choose **History** to find a saved conversation on this device.
 - [Pick a model](https://openlatent.net/app/#models). Compare memory and storage, then try a local speed test.
+- [Follow Latent Labs on Hugging Face](https://huggingface.co/OpenLatentLab) for text and image model releases, file checksums and setup notes.
 - [Pair your phone with your computer](LINK.md). Send a message or draw a picture using a model saved on your Mac or Windows PC.
 - [Open Privacy](https://openlatent.net/app/#privacy). Review a web request before sending it, or switch on Blackout Mode to pause network access for LATΞNT tabs in this browser.
 - [Try an example Stack](https://github.com/OpenLatentLab/stacks#try-it-in-a-minute). Inspect its settings offline with Lens.
@@ -41,4 +42,4 @@ For help with sign-in, installation or privacy, email [hello@openlatent.net](mai
 
 Read the [release notes](CHANGELOG.md) for changes to chat, images and the desktop experience. The [Stacks repository](https://github.com/OpenLatentLab/stacks) contains the file format, developer tools and working examples.
 
-[Report a security issue in private](SECURITY.md) · [OpenLatentLab](https://github.com/OpenLatentLab) · [Follow @openlatent](https://x.com/openlatent)
+[Report a security issue in private](SECURITY.md) · [OpenLatentLab](https://github.com/OpenLatentLab) · [Hugging Face](https://huggingface.co/OpenLatentLab) · [Follow @openlatent](https://x.com/openlatent)
