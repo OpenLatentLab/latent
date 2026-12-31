@@ -4,6 +4,13 @@
 
 ## December 30, 2026
 
+### Six LATΞNT LABS editions
+
+- [Models](https://openlatent.net/app/#models) now downloads the six editions from [OpenLatentLab on Hugging Face](https://huggingface.co/OpenLatentLab). Existing verified copies still work. The same byte counts and SHA-256 fingerprints apply to local imports.
+- Pocket, Chat, Think and all 17 Roam files have matching Stacks. Glass and Dusk include sample recipes, use separate text encoders and share a single image decoder. See [device tests](DEVICES.md) and the [Dusk license](https://huggingface.co/OpenLatentLab/LATENT-Dusk/blob/main/LICENSE).
+- **Plan a coin launch** in Think and Roam accepts any network. The local worksheet checks percentages, base units and whether each allocation can be represented exactly. Draft in Chat turns off Web and asks before replacing an existing draft.
+- For a single explicit supply and recognized allocation labels, Chat shows a separate local calculation. It can flag a conflicting remainder in the model reply. Check network rules against current documentation before signing anything outside the app.
+
 ### Sign-in check
 
 - Fixed a temporary error that could stop browser verification before a visitor returned to the app.
