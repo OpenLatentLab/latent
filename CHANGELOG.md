@@ -4,13 +4,17 @@
 
 ## December 30, 2026
 
+### Domain verification
+
+- [openlatent.net](https://openlatent.net/) and [www.openlatent.net](https://www.openlatent.net/) now use DNSSEC. DNS resolvers that check signatures can verify the addresses they receive for both names.
+
 ### Optional launch worksheet
 
 - Supply and allocation calculations stay in **Plan a coin launch**. Open it when you want to check the numbers. Ordinary messages in Chat leave the worksheet closed.
 
 ### Six LATΞNT LABS editions
 
-- [Models](https://openlatent.net/app/#models) now downloads the six editions from [OpenLatentLab on Hugging Face](https://huggingface.co/OpenLatentLab). Existing verified copies still work. The same byte counts and SHA-256 fingerprints apply to local imports.
+- [Models](https://openlatent.net/app/#models) now downloads the six editions from [OpenLatentLab on Hugging Face](https://huggingface.co/OpenLatentLab). Existing verified copies still work. The **Verified** shield appears once the local files match the expected sizes and SHA-256 fingerprints.
 - Pocket, Chat, Think and all 17 Roam files have matching Stacks. Glass and Dusk include sample recipes, use separate text encoders and share a single image decoder. See [device tests](DEVICES.md) and the [Dusk license](https://huggingface.co/OpenLatentLab/LATENT-Dusk/blob/main/LICENSE).
 - **Plan a coin launch** in Think and Roam accepts any network. The local worksheet checks percentages, base units and whether each allocation can be represented exactly. Draft in Chat turns off Web and asks before replacing an existing draft.
 
@@ -22,7 +26,7 @@
 
 - [Season 00](https://openlatent.net/early-access) checks your browser before starting X sign-in or sending an email code. If you close the check, you can try again without leaving the page.
 - The pass and leaderboard load the information each view needs. Background tabs pause automatic updates.
-- Public scripts, fonts and artwork can load directly from the edge. The [homepage](https://openlatent.net/) and footer now link to [Latent Labs on Hugging Face](https://huggingface.co/OpenLatentLab).
+- Public scripts, fonts and artwork can load directly from the edge. The [homepage](https://openlatent.net/) and footer now link to [LATΞNT LABS on Hugging Face](https://huggingface.co/OpenLatentLab).
 
 ### Offline workspace
 
