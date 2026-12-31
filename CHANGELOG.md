@@ -4,6 +4,11 @@
 
 ## December 30, 2026
 
+### Hugging Face model cards
+
+- Each [LATΞNT LABS model card](https://huggingface.co/OpenLatentLab) now puts the files, license and [LATΞNT Docs](https://openlatent.net/docs) at the top. The model files and their checksums are unchanged.
+- Open the Stacks for [Pocket](https://huggingface.co/OpenLatentLab/LATENT-Pocket) and [Chat](https://huggingface.co/OpenLatentLab/LATENT-Chat), the coin launch worksheets for [Think](https://huggingface.co/OpenLatentLab/LATENT-Think) and [Roam](https://huggingface.co/OpenLatentLab/LATENT-Roam), or the image recipes for [Glass](https://huggingface.co/OpenLatentLab/LATENT-Glass) and [Dusk](https://huggingface.co/OpenLatentLab/LATENT-Dusk) directly from their cards.
+
 ### Domain verification and traffic protection
 
 - [openlatent.net](https://openlatent.net/) and [www.openlatent.net](https://www.openlatent.net/) now use DNSSEC. DNS resolvers that check signatures can verify the addresses they receive for both names.
