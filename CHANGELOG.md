@@ -4,9 +4,10 @@
 
 ## December 30, 2026
 
-### Domain verification
+### Domain verification and traffic protection
 
 - [openlatent.net](https://openlatent.net/) and [www.openlatent.net](https://www.openlatent.net/) now use DNSSEC. DNS resolvers that check signatures can verify the addresses they receive for both names.
+- The homepage now extends the early access browser check to a recurring automated visitor. Regular browsing and verified crawlers are outside this check.
 
 ### Optional launch worksheet
 
