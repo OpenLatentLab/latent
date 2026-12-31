@@ -4,6 +4,10 @@
 
 ## December 30, 2026
 
+### Sign-in check
+
+- Fixed a temporary error that could stop browser verification before a visitor returned to the app.
+
 ### Season 00 sign-in and rankings
 
 - [Season 00](https://openlatent.net/early-access) checks your browser before starting X sign-in or sending an email code. If you close the check, you can try again without leaving the page.
