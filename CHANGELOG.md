@@ -4,6 +4,16 @@
 
 ## December 30, 2026
 
+### Season 00 sign-in and rankings
+
+- [Season 00](https://openlatent.net/early-access) checks your browser before starting X sign-in or sending an email code. If you close the check, you can try again without leaving the page.
+- The pass and leaderboard load the information each view needs. Background tabs pause automatic updates.
+- Public scripts, fonts and artwork can load directly from the edge. The [homepage](https://openlatent.net/) and footer now link to [Latent Labs on Hugging Face](https://huggingface.co/OpenLatentLab).
+
+### Offline workspace
+
+- Signed-in pages keep the original HTML that LATΞNT checks when saving the workspace for offline use.
+
 ### Afterlight cookie notice
 
 - On the [homepage](https://openlatent.net/), open **Essential cookies** to see how sign-in cookies work and which preferences your browser saves.
