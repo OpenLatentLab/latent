@@ -4,6 +4,11 @@
 
 ## December 30, 2026
 
+### Afterlight cookie notice
+
+- On the [homepage](https://openlatent.net/), open **Essential cookies** to see how sign-in cookies work and which preferences your browser saves.
+- Choose **Got it** to dismiss the notice. Your browser remembers that choice when you return.
+
 ### Compute and the Afterlight sign-in
 
 - Explore [Compute](https://openlatent.net/app/#compute) through Rent, Trade and Supply. Each choice pairs a new landscape with an example of how GPU time works.
