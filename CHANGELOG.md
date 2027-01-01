@@ -4,6 +4,12 @@
 
 ## January 1, 2027
 
+### Hugging Face download counts
+
+- The counter beside the Hugging Face icon on [the public entrance](https://openlatent.net/reveal) adds up all-time downloads across the six [LATΞNT LABS models](https://huggingface.co/OpenLatentLab).
+- In [Models](https://openlatent.net/app/#models), Orbit shows the selected model’s downloads beneath its planet. The neighboring planets show their own counts on phones and computers.
+- Select the total or the count under a planet to see the breakdown, last check and links to the model cards. Counts refresh every five minutes while visible. Blackout pauses network checks.
+
 ### Desktop downloads and web installation
 
 - Open [Downloads](https://openlatent.net/app/#downloads) with your beta access to get the **Mac DMG** or **Windows EXE**. The Mac app works on Apple silicon and Intel. Windows setup selects x64 or ARM64. [Installation guide](DESKTOP.md)
