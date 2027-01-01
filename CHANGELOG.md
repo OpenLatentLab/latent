@@ -4,6 +4,12 @@
 
 ## January 1, 2027
 
+### Desktop downloads and web installation
+
+- Open [Downloads](https://openlatent.net/app/#downloads) with your beta access to get the **Mac DMG** or **Windows EXE**. The Mac app works on Apple silicon and Intel. Windows setup selects x64 or ARM64. [Installation guide](DESKTOP.md)
+- The desktop previews are unsigned. If your computer blocks installation, choose **Install web app** for a separate window or **Open web app** to stay in the browser. Phones and tablets show the web app first.
+- Check either file under **Requirements → Verify downloads**. Choose models separately in [Models](https://openlatent.net/app/#models) or browse all six editions on [Hugging Face](https://huggingface.co/OpenLatentLab).
+
 ### Prism × Gallery on mobile
 
 - Tap **Menu** in [Chat](https://openlatent.net/app/#chat) or **More** on another page to open Workspace. The large landscape shows where you are. Tap it to go back to your draft, search or article without losing your place.

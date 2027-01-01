@@ -12,7 +12,7 @@
 
 ## On your device
 
-[**Install on Mac**](DESKTOP.md#mac)　·　[**Install on Windows**](DESKTOP.md#windows)　·　[Desktop releases](https://github.com/OpenLatentLab/latent/releases)　·　[Device tests](DEVICES.md)
+[**Open Downloads**](https://openlatent.net/app/#downloads) · [Mac DMG](DESKTOP.md#mac) · [Windows EXE](DESKTOP.md#windows) · [Install the web app](DESKTOP.md#web-app) · [Device tests](DEVICES.md)
 
 ## Start here
 
