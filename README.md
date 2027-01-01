@@ -17,10 +17,10 @@
 ## Start here
 
 - [Customize your Dashboard](https://openlatent.net/app/). Pick a theme orb, arrange widgets and choose shortcuts. On a phone, tap the sliders at the top.
-- [Open Chat](https://openlatent.net/app/#chat). Tap the microphone to dictate, or choose **History** to find a saved conversation on this device.
+- [Open Chat](https://openlatent.net/app/#chat). Tap the microphone to dictate, or choose **History** to find a saved conversation on this device. In mobile Chat, tap **Menu** for the workspace or the round LATΞNT mark beside your message for **Dashboard**.
 - [Pick a model](https://openlatent.net/app/#models). Compare memory and storage, then try a local speed test.
 - [Follow LATΞNT LABS on Hugging Face](https://huggingface.co/OpenLatentLab) for text and image model releases, file checksums and setup notes.
-- [Pair your phone with your computer](LINK.md). Send a message or draw a picture using a model saved on your Mac or Windows PC.
+- [Pair your phone with your computer](LINK.md). Send a message or draw a picture using a model saved on your Mac or Windows PC. For Glass and Dusk, open **Models → Images** on your phone or tablet and tap **Use Link**.
 - [Open Privacy](https://openlatent.net/app/#privacy). Review a web request before sending it, or switch on Blackout Mode to pause network access for LATΞNT tabs in this browser.
 - [Try an example Stack](https://github.com/OpenLatentLab/stacks#try-it-in-a-minute). Inspect its settings offline with Lens.
 - [Try Proof of Local](https://openlatent.net/challenges). Earn up to 1,700 LP on your Season 00 pass. [See the seven challenges](https://openlatent.net/docs#pass/proof-of-local) and how to collect after an offline session.
