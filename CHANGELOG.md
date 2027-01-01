@@ -4,6 +4,12 @@
 
 ## January 1, 2027
 
+### Prism × Gallery on mobile
+
+- Tap **Menu** in [Chat](https://openlatent.net/app/#chat) or **More** on another page to open Workspace. The large landscape shows where you are. Tap it to go back to your draft, search or article without losing your place.
+- [Dashboard](https://openlatent.net/app/), Chat and [Privacy](https://openlatent.net/app/#privacy) share the landscapes. The other nine pages have illustrated shortcuts that stay in the same order. Turn your phone sideways to see both groups side by side.
+- Tap the portrait for your account. **My Stack** and **Saved tests** sit above the theme colors. The three dots beside the device button open email, policies and social links.
+
 ### Page navigation and mobile startup
 
 - Move between [Season 00](https://openlatent.net/season-00), [Challenges](https://openlatent.net/challenges) and the [Leaderboard](https://openlatent.net/leaderboard) without reloading the page. The lake stays in view while the next tab gets ready. Back and Forward follow the tabs you visited.
