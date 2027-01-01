@@ -4,6 +4,11 @@
 
 ## January 1, 2027
 
+### Website announcement bar
+
+- Tap the Solana address in the mercury bar to copy it. The shorter mobile label copies the full address too. If your browser blocks copying, the bar selects the address for you.
+- You can check the same address on the [GitHub profile](https://github.com/OpenLatentLab) and in [The Model Family on Hugging Face](https://huggingface.co/collections/OpenLatentLab/latnt-the-model-family).
+
 ### Season 00 social links
 
 - [Season 00](https://openlatent.net/season-00) now groups [X](https://x.com/openlatent), [GitHub](https://github.com/OpenLatentLab) and [Hugging Face](https://huggingface.co/OpenLatentLab) beside the animation control. Each profile opens in a new tab so you can keep your place on your pass, Challenges or the leaderboard.
