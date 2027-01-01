@@ -4,6 +4,10 @@
 
 ## January 1, 2027
 
+### Season 00 social links
+
+- [Season 00](https://openlatent.net/season-00) now groups [X](https://x.com/openlatent), [GitHub](https://github.com/OpenLatentLab) and [Hugging Face](https://huggingface.co/OpenLatentLab) beside the animation control. Each profile opens in a new tab so you can keep your place on your pass, Challenges or the leaderboard.
+
 ### A simpler entrance
 
 - From the sculpture, choose [Enter LATΞNT](https://openlatent.net/reveal) to reach sign-in. Our three bars form the E. Personal invitations still carry your referral through sign-in.
