@@ -4,6 +4,12 @@
 
 ## January 1, 2027
 
+### Faster mobile setup and clearer navigation
+
+- Phones can open the installation guide and [Docs](https://openlatent.net/app/#docs) without loading the entire workspace. The sign-in artwork now scales to the screen.
+- Turn your phone sideways and My Stack sits beside the navigation tabs, leaving more room to read. Chat and Dashboard keep their own layouts.
+- On narrow screens, the outer planets in [Models](https://openlatent.net/app/#models) stay within reach and article controls fit inside the reader. Back to top, Edit profile and the backup help link have larger tap targets.
+
 ### Hugging Face download counts
 
 - The counter beside the Hugging Face icon on [the public entrance](https://openlatent.net/reveal) adds up all-time downloads across the six [LATΞNT LABS models](https://huggingface.co/OpenLatentLab).
