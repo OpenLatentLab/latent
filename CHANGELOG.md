@@ -4,6 +4,10 @@
 
 ## January 1, 2027
 
+### Season 00 entry
+
+- The [lake screen](https://openlatent.net/early-access?view=season) and your [Season 00 pass](https://openlatent.net/season-00) now use the same **Enter LATΞNT** button and three-bar mark as the homepage. At the lake, it opens sign-in. On your pass, it takes you into LATΞNT.
+
 ### Website announcement bar
 
 - Tap the Solana address in the mercury bar to copy it. The shorter mobile label copies the full address too. If your browser blocks copying, the bar selects the address for you.
