@@ -4,6 +4,13 @@
 
 ## January 1, 2027
 
+### Open LATΞNT from Home
+
+- [Home](https://openlatent.net/) opens directly to the five chapters. Choose **Open app** to sign in or select [Season 00](https://openlatent.net/season-00) from the menu for your pass, challenges and rankings. Older reveal links take you to Home.
+- Open [Downloads](https://openlatent.net/app/#downloads) for the Windows and Mac installers. If you need to sign in, the link takes you back to Downloads afterward.
+- Home, Downloads and sign-in now group the X, GitHub and Hugging Face links together. The sign-in screen also shows the download total for all six models.
+- Updated link previews, guides and in-app wording. Existing passes, points, saved work and access stay the same.
+
 ### Season 00 entry
 
 - The [lake screen](https://openlatent.net/early-access?view=season) and your [Season 00 pass](https://openlatent.net/season-00) now use the same **Enter LATΞNT** button and three-bar mark as the homepage. At the lake, it opens sign-in. On your pass, it takes you into LATΞNT.
