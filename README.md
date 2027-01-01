@@ -10,6 +10,12 @@
 
 [Open LATΞNT](https://openlatent.net/app/) · [Read the guides](https://openlatent.net/app/#docs) · [What's new](CHANGELOG.md) · [Stacks and Lens](https://github.com/OpenLatentLab/stacks)
 
+**LATΞNT · Solana contract address (CA)**
+
+```text
+6ckjdmhro4RmJSEip2e6owcUdjDnMm3nQD87yTjLTNT
+```
+
 ## On your device
 
 [**Open Downloads**](https://openlatent.net/app/#downloads) · [Mac DMG](DESKTOP.md#mac) · [Windows EXE](DESKTOP.md#windows) · [Install the web app](DESKTOP.md#web-app) · [Device tests](DEVICES.md)
