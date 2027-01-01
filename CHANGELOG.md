@@ -2,6 +2,14 @@
 
 [Open the workspace](https://openlatent.net/app/) · [Read the guides](https://openlatent.net/app/#docs) · [Explore Stacks](https://github.com/OpenLatentLab/stacks)
 
+## January 1, 2027
+
+### Mobile Chat and image models
+
+- In [Chat](https://openlatent.net/app/#chat), tap **Menu** at the top left to open Workspace. Tap the round LATΞNT mark beside your message to reveal **Dashboard**. Your draft stays in Chat when you visit Dashboard and come back.
+- Download, resume or import **Glass** and **Dusk** on a computer. On a phone or tablet, open [Models → Images](https://openlatent.net/app/#models), choose a model and tap **Use Link** to [pair with your computer](LINK.md).
+- To reclaim space from an earlier mobile download, choose **Remove Glass** or **Remove Dusk**. Check the size and confirm. The other model keeps the shared decoder if it needs it.
+
 ## December 30, 2026
 
 ### Hugging Face model cards
