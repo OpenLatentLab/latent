@@ -12,7 +12,7 @@ These tests used the LATΞNT workspace on an Apple M4 Max with 48 GB of unified 
 | :---: | :---: |
 | ![Cobalt glass bird on a black stand](assets/glass-bird.png) | ![Origami crane with translucent wings at sunset](assets/origami-crane.png) |
 
-These runs used different sizes. Use the same model, size, sample and device settings for a speed comparison. A phone has its own memory limits. A narrow desktop window checks the layout only.
+These runs used different sizes. Use the same model, size, sample and device settings for a speed comparison. A narrow desktop window checks the layout only. On a phone or tablet, [use Link](LINK.md) to run Glass or Dusk on a paired computer.
 
 ## LATΞNT LABS editions
 
@@ -22,13 +22,15 @@ We checked the **Verified** shield for all six editions after import. For Roam w
 
 ## Repeat the sample
 
-1. In [Models](https://openlatent.net/app/#models), select **Images**. Choose **Glass** for the bird or **Dusk** for the crane.
+1. On a computer, open [Models](https://openlatent.net/app/#models) and select **Images**. Choose **Glass** for the bird or **Dusk** for the crane.
 2. Check the browser’s graphics support and storage estimate. Download the files once and let the app verify them.
 3. Choose **Try sample**. Leave the prompt and size as supplied to reuse the sample seed, the number that controls the starting noise.
 4. Select **Generate on device**. Record the time beside the finished image. For a more representative result, run it three times and use the middle value. Hardware and browser differences can change the pixels and the time.
 5. To test a local run, turn off network access in [Blackout Mode](https://openlatent.net/app/#privacy). Return to Images and generate again. A change of size or prompt gives you a new seed.
 
 ## Link from a smaller screen
+
+On a phone or tablet, choose **Models → Images**, select **Glass** or **Dusk**, then tap **Use Link**. The model files stay on your computer. If you started a download on your mobile device earlier, you can choose **Remove Glass** or **Remove Dusk**. Check the space shown and confirm to clear those files from that device.
 
 We paired two separate browser sessions on the same M4 Max using a test account. The receiving window had a 402 × 822 viewport and no model files. This checks the transfer and mobile layout. The Mac ran all three models.
 
