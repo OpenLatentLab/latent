@@ -4,6 +4,12 @@
 
 ## January 1, 2027
 
+### Page navigation and mobile startup
+
+- Move between [Season 00](https://openlatent.net/season-00), [Challenges](https://openlatent.net/challenges) and the [Leaderboard](https://openlatent.net/leaderboard) without reloading the page. The lake stays in view while the next tab gets ready. Back and Forward follow the tabs you visited.
+- When you open LATΞNT from your phone’s Home Screen, **Opening your workspace** still appears during startup. The loading screen stays out of the way as you move through the app and website.
+- On a computer, the current page stays visible while you switch between the [workspace](https://openlatent.net/app/) and [Downloads](https://openlatent.net/app/#downloads).
+
 ### Mobile Chat and image models
 
 - In [Chat](https://openlatent.net/app/#chat), tap **Menu** at the top left to open Workspace. Tap the round LATΞNT mark beside your message to reveal **Dashboard**. Your draft stays in Chat when you visit Dashboard and come back.
