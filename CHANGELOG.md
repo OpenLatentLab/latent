@@ -4,6 +4,11 @@
 
 ## January 1, 2027
 
+### A simpler entrance
+
+- From the sculpture, choose [Enter LATΞNT](https://openlatent.net/reveal) to reach sign-in. Our three bars form the E. Personal invitations still carry your referral through sign-in.
+- The opening and closing scenes now read “The next chapter starts on Solana.” The artwork extends to the top of the page with the announcement strip removed.
+
 ### Faster mobile setup and clearer navigation
 
 - Phones can open the installation guide and [Docs](https://openlatent.net/app/#docs) without loading the entire workspace. The sign-in artwork now scales to the screen.
