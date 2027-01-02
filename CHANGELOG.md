@@ -4,6 +4,13 @@
 
 ## January 1, 2027
 
+### Five research Stacks and a Meteora range guide
+
+- Open [Models](https://openlatent.net/app/#models) and choose **DLMM guide**. Compare a 21-bin range with a 61-bin range on the same SOL/USDC snapshot. Move the active bin up or down and see when the narrower position holds only one token.
+- [Tally](https://huggingface.co/OpenLatentLab/LATENT-Tally) checks fees, slippage and break-even prices on paper. [Rift](https://huggingface.co/OpenLatentLab/LATENT-Rift) checks allocations, mint permissions and the evidence behind fee claims. Their [Meteora worksheet](https://openlatent.net/docs#start/meteora) runs offline with Python. It uses supplied data and never connects to a wallet.
+- Try [Spark](https://huggingface.co/OpenLatentLab/LATENT-Spark) for short launch copy, [Fable](https://huggingface.co/OpenLatentLab/LATENT-Fable) for a scene and image brief, or [Echo](https://huggingface.co/OpenLatentLab/LATENT-Echo) to sort community questions and draft replies.
+- [Import a Stack](https://openlatent.net/docs#start/research-editions) to use the role with Chat or Think. The separate local editions include test notes and tools. Tally includes a 2.49 GB GGUF. The other four work with your own authorized source files.
+
 ### A clearer Compute view
 
 - The night sky in [Compute](https://openlatent.net/app/#compute) now extends behind the sidebar and mobile dock, keeping the GPU visible even with a light finish.
