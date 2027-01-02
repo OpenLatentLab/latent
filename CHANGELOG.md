@@ -4,6 +4,11 @@
 
 ## January 1, 2027
 
+### A clearer Compute view
+
+- The night sky in [Compute](https://openlatent.net/app/#compute) now extends behind the sidebar and mobile dock, keeping the GPU visible even with a light finish.
+- The heading and the Rent, Trade and Supply tabs have more space between letters. The “Your GPU” label stays on one line when you turn your phone sideways.
+
 ### Profile links in the header
 
 - On [Home](https://openlatent.net/#your-stack) and [Downloads](https://openlatent.net/app/#downloads), GitHub and Hugging Face now appear once beside X in the top bar. The final chapter and expanded menus keep Privacy, Cookies, Terms and email.
