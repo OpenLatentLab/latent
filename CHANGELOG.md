@@ -4,6 +4,17 @@
 
 ## January 1, 2027
 
+### Alpenglow
+
+- Open [Token](https://openlatent.net/#token) from Home, Downloads or your workspace. Switch the sky between Alpenglow, Blue hour and Northern lights.
+- Choose 15 minutes, 1 hour, 2 hours or 24 hours. Drag across the chart or use the arrow keys to inspect a price and its volume. Copy the full LATΞNT address with one tap.
+- Open the market status to see when each source was checked, pause updates or compare volume across intervals. Blackout Mode stops requests and keeps the last reading from your tab visible.
+
+### Token market data
+
+- Fixed an empty chart on first open by switching to the LATΞNT / SOL pool on Meteora. The chart shows five-minute intervals in USD and the current pool price. Until the pool has a full day of history, the 24-hour view shows the time since launch.
+- A saved reading keeps its original timestamp. Missing intervals stay visible as gaps.
+
 ### Open LATΞNT from Home
 
 - [Home](https://openlatent.net/) opens directly to the five chapters. Choose **Open app** to sign in or select [Season 00](https://openlatent.net/season-00) from the menu for your pass, challenges and rankings. Older reveal links take you to Home.
