@@ -4,6 +4,11 @@
 
 ## January 1, 2027
 
+### Profile links in the header
+
+- On [Home](https://openlatent.net/#your-stack) and [Downloads](https://openlatent.net/app/#downloads), GitHub and Hugging Face now appear once beside X in the top bar. The final chapter and expanded menus keep Privacy, Cookies, Terms and email.
+- Pages without those header links keep their existing profile buttons.
+
 ### Alpenglow
 
 - Open [Token](https://openlatent.net/#token) from Home, Downloads or your workspace. Switch the sky between Alpenglow, Blue hour and Northern lights.
